@@ -1,0 +1,17 @@
+# Data and models
+data/
+checkpoints/
+__pycache__/
+*.pth
+*.pt
+
+# Python
+.env
+.venv/
+venv/
+*.pyc
+.DS_Store
+
+# Logs and temp
+*.log
+*.tmp
